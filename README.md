@@ -8,4 +8,6 @@
 
 Репозиторий работы: https://github.com/whatislav/pa2
 
+Ход работы описан в комментариях в коде и в ячейках с текстом в ноутбуке
+
 Запуск: `pip install -r requirements.txt`, затем `jupyter notebook RFSD_analysis.ipynb`.
